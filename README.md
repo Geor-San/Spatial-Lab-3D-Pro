@@ -1,4 +1,3 @@
-<img width="1080" height="780" alt="Captura de pantalla (443)" src="https://github.com/user-attachments/assets/e66eea18-6d54-4e24-92b9-da7c2d4a35b0" />
 # Spatial Lab 3D Pro
 
 **Mezclador de Audio Binaural 3D Multipista gratuito directamente en tu navegador.**
@@ -13,3 +12,4 @@
 * **Simulación de Acústica (Room Engine):** Elige entre distintos recintos (Cabina Vocal, Estudio de Mezcla, Teatro, Club, Auditorio Sinfónico o Catedral) ajustando reflexiones tempranas y reverberación difusa.
 * **Privado y sin instalación:** Funciona íntegramente en el navegador sin instalar plugins ni subir tus audios a servidores externos.
 * **Grabación y exportación a WAV:** Graba tu sesión espacial en vivo y descarga el resultado en formato WAV.
+<img width="1080" height="780" alt="Captura de pantalla (443)" src="https://github.com/user-attachments/assets/f9281ba4-4dd9-499f-965e-80ba980e35ff" />
