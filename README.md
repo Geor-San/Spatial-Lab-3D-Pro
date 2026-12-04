@@ -1,3 +1,4 @@
+<img width="1080" height="780" alt="Captura de pantalla (443)" src="https://github.com/user-attachments/assets/e66eea18-6d54-4e24-92b9-da7c2d4a35b0" />
 # Spatial Lab 3D Pro
 
 **Mezclador de Audio Binaural 3D Multipista gratuito directamente en tu navegador.**
