@@ -1,6 +1,6 @@
 # Spatial Lab 3D Pro
 
-**Free browser-based 3D & 8D Binaural Multi-Track Audio Mixer.**
+**Free browser-based 3D Binaural Multi-Track Audio Mixer.**
 
 👉 **[Launch Spatial Lab 3D Pro](https://spatiallab3dpro.pages.dev/)**
 
