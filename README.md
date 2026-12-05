@@ -4,7 +4,7 @@
 
 👉 **[Launch Spatial Lab 3D Pro](https://spatiallab3dpro.pages.dev/)**
 
-## ¡Heads up! (I didn't know that)
+## ¡Heads up! (I didn't know; I will change the website later on)
 
 If you are in Spain, some internet providers accidentally block parts of the web during football matches, which may temporarily stop my site from loading.
 
