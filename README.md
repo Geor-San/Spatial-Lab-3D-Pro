@@ -7,7 +7,7 @@
 ## ¡Heads up! 
 
 If you are in Spain, some internet providers accidentally block parts of the web during football matches, which may temporarily stop my site from loading.
-How to fix it in 10 seconds? Turn on any free VPN, such as Cloudflare WARP (also available for Android and iOS). Once the match is over, the site will work normally again.
+How to fix it in 10 seconds? Turn on any free VPN, such as Cloudflare WARP (also available for Windows, Android and iOS). Once the match is over, the site will work normally again.
 
 ## Key Features
 
