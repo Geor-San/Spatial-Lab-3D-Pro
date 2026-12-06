@@ -6,7 +6,7 @@
 
 ## ¡Heads up! (I didn't know; I will change the website later on)
 
-If you are in Spain, some internet providers accidentally block parts of the web during football matches, which may temporarily stop my site from loading.
+If you are in Spain, some internet providers accidentally block this website during football matches, which may temporarily stop it from loading.
 
 ¿How to access the site in that case? Use Cloudflare WARP (Windows, Android, or iOS) or any VPN. Once the match is over, it will work normally again.
 
