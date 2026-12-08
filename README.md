@@ -1,4 +1,4 @@
-# Spatial Lab 3D Pro
+# Spatial Lab 3D Pro 🎧
 
 **Free browser-based 3D Binaural Multi-Track Audio Mixer.**
 
