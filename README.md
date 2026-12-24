@@ -18,5 +18,6 @@ If you are in Spain, some internet providers accidentally block this website dur
 * **Room Acoustics Engine:** Simulate spaces like Vocal Booth, Control Room, Theater, Club, Symphony Hall, or Cathedral with early reflections and diffuse reverb.
 * **100% Private & Browser-Based:** Runs directly in your browser with zero plugins and no audio files uploaded to external servers.
 * **Live Recording & WAV Export:** Record your 3D spatial mix live and download the result in WAV format.
+  
 * <img width="1080" height="780" alt="Captura de pantalla (443)" src="https://github.com/user-attachments/assets/f9281ba4-4dd9-499f-965e-80ba980e35ff" />
 
